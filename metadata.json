@@ -1,0 +1,7 @@
+{
+  "name": "Nostalgic Mini-hompy",
+  "description": "A retro-style Korean social networking service replica featuring a profile room, photo gallery with AI-generated captions, diary, and guestbook.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
